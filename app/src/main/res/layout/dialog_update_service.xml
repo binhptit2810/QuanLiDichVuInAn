@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <EditText
+        android:id="@+id/edtSuaLoai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Loại in"/>
+
+    <EditText
+        android:id="@+id/edtSuaKichThuoc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kích thước"/>
+
+    <EditText
+        android:id="@+id/edtSuaGia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Giá"
+        android:inputType="numberDecimal"/>
+
+</LinearLayout>

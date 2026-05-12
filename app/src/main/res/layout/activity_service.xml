@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <EditText
+        android:id="@+id/edtMa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mã dịch vụ"/>
+
+    <EditText
+        android:id="@+id/edtLoai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Loại in"/>
+
+    <EditText
+        android:id="@+id/edtKichThuoc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kích thước"/>
+
+    <EditText
+        android:id="@+id/edtGia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Giá mỗi m²"
+        android:inputType="numberDecimal"/>
+
+    <Button
+        android:id="@+id/btnThem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Thêm dịch vụ"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerService"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>
